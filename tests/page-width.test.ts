@@ -3,7 +3,7 @@ import { pageWrapClass } from "@/lib/page-width";
 
 describe("pageWrapClass", () => {
   it("full بلا سقف عرض — جداول كاملة ورسم مسرحي", () => {
-    expect(pageWrapClass("full")).toBe("w-full px-4 py-6");
+    expect(pageWrapClass("full")).toBe("w-full px-4 py-4");
   });
 
   it("wide بسقف استراتيجي موسّع", () => {

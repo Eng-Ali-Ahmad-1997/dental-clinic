@@ -123,9 +123,9 @@
   --color-tooth-line: #a2957d;
   --color-tooth-line-soft: #c7bca4;
 
-  /* نصف القطر — ألواح 20px وحقول 12px، أقرب إلى لغة زوايا بطاقة المصادقة */
+  /* نصف القطر — ألواح 20px وحقول 10px، مطابق لزوايا حقول صفحة التسجيل */
   --radius-panel: 20px;
-  --radius-field: 12px;
+  --radius-field: 10px;
 
   /* ظلال نيلية بصبغة ظل بطاقة المصادقة rgb(76 88 180) — ثلاث درجات */
   --shadow-xs: 0 1px 2px 0 rgb(76 88 180 / 0.08);
@@ -288,6 +288,42 @@ body {
 @utility focus-ring {
   outline: 2px solid var(--color-primary-500);
   outline-offset: 2px;
+}
+
+/*
+ * توحيد حقول الكتابة داخل النظام مع حقول صفحات الدخول والتسجيل:
+ * تعبئة رمادية فاتحة بلا إطار، وحلقة تركيز نيلية بدل الحد، وارتفاع 48px.
+ * القاعدة تستهدف عناصر الإدخال حصراً (لا الأزرار والشرائح التي تتشاركها أصنافاً)،
+ * وصفحات المصادقة تُستثنى صراحة عبر data-auth على غلاف AuthShell كي تبقى بتصميمها
+ * الأصلي، والحقول السريرية المكثفة (text-xs / py-1 / py-1.5) تبقى بارتفاعها الصغير.
+ */
+input.rounded-field:not([data-auth] *),
+select.rounded-field:not([data-auth] *),
+textarea.rounded-field:not([data-auth] *) {
+  border: 0;
+  background: var(--color-warm-100);
+  box-shadow: none;
+}
+
+input.rounded-field:not([data-auth] *):not(.text-xs):not(.py-1):not(.py-1\.5):not(.text-\[11px\]),
+select.rounded-field:not([data-auth] *):not(.text-xs):not(.py-1):not(.py-1\.5):not(.text-\[11px\]),
+textarea.rounded-field:not([data-auth] *):not(.text-xs):not(.py-1):not(.py-1\.5):not(.text-\[11px\]) {
+  min-height: 48px;
+}
+
+input.rounded-field:not([data-auth] *):focus,
+select.rounded-field:not([data-auth] *):focus,
+textarea.rounded-field:not([data-auth] *):focus {
+  outline: 2px solid var(--color-primary-500);
+  outline-offset: 0;
+  background: var(--color-surface-raised);
+}
+
+input.rounded-field:not([data-auth] *)[aria-invalid="true"],
+select.rounded-field:not([data-auth] *)[aria-invalid="true"],
+textarea.rounded-field:not([data-auth] *)[aria-invalid="true"] {
+  outline: 2px solid var(--color-danger-500);
+  outline-offset: 0;
 }
 
 /* روابط ثانوية هادئة في صفحات المصادقة — تُنسب بلا ضجيج */

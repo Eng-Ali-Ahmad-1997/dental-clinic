@@ -93,7 +93,7 @@ export default async function DashboardPage() {
       />
 
       {/* صف بطاقات الإحصاء — المرضى، موعد اليوم، دخل اليوم، المستحقات */}
-      <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+      <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-5">
         <StatCard
           value={String(patients.length)}
           label={t("dashboard.statPatients")}

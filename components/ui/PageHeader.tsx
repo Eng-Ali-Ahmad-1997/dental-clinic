@@ -18,7 +18,7 @@ export function HeaderDivider({ className }: { className?: string }) {
   return (
     <div
       role="presentation"
-      className={cn("mt-4 flex items-center gap-2", className)}
+      className={cn("mt-3 flex items-center gap-2", className)}
     >
       <span
         aria-hidden
@@ -45,7 +45,7 @@ export function PageHeader({
   className,
 }: PageHeaderProps) {
   return (
-    <header className={cn("mb-5", className)}>
+    <header className={cn("mb-4", className)}>
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="flex items-start gap-3">
           {leading}

@@ -15,10 +15,10 @@ export type PageWidth =
 export function pageWrapClass(width: PageWidth): string {
   switch (width) {
     case "full":
-      return "w-full px-4 py-6";
+      return "w-full px-4 py-4";
     case "wide":
-      return "mx-auto w-full max-w-7xl px-4 py-6";
+      return "mx-auto w-full max-w-7xl px-4 py-4";
     case "reading":
-      return "mx-auto w-full max-w-3xl px-4 py-8";
+      return "mx-auto w-full max-w-3xl px-4 py-6";
   }
 }

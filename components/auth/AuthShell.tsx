@@ -39,6 +39,7 @@ export function AuthShell({
       dir={dir}
       style={{ colorScheme: "light" }}
       className="flex min-h-screen items-center justify-center bg-[#dfe3f5] px-4 py-10"
+      data-auth=""
     >
       <div
         className={cn(
