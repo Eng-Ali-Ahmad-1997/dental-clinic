@@ -602,7 +602,7 @@ export const ar = {
   "auth.signup.clinicCreated": "تم إنشاء العيادة!",
   "auth.signup.clinicName": "اسم العيادة",
   "auth.signup.clinicReady": "عيادتك جاهزة الآن",
-  "auth.signup.continueSetup": "المتابعة إلى إعداد العيادة",
+  "auth.signup.enterApp": "الدخول إلى النظام",
   "auth.signup.doctorName": "اسم الطبيب",
   "auth.signup.failed": "تعذر إنشاء الحساب — تحقق من البيانات المدخلة",
   "auth.signup.password": "كلمة المرور",

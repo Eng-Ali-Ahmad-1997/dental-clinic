@@ -599,7 +599,7 @@ export const en: Partial<Dictionary> = {
   "auth.signup.clinicCreated": "Clinic created!",
   "auth.signup.clinicName": "Clinic Name",
   "auth.signup.clinicReady": "Your clinic is ready",
-  "auth.signup.continueSetup": "Continue to clinic setup",
+  "auth.signup.enterApp": "Enter the app",
   "auth.signup.doctorName": "Doctor Name",
   "auth.signup.failed": "Sign up failed — check the entered details",
   "auth.signup.password": "Password",

@@ -97,13 +97,13 @@ export default function SignupPage() {
             <button
               type="button"
               onClick={() => {
-                router.push("/setup");
+                router.push("/dashboard");
                 router.refresh();
               }}
               className="h-12 w-full rounded-[10px] text-[15px] font-semibold text-white transition-colors hover:opacity-90"
               style={{ background: "#5B6CE4" }}
             >
-              {t("auth.signup.continueSetup")}
+              {t("auth.signup.enterApp")}
             </button>
             <a
               href="/login"
